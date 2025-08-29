@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+</head>
+<body>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: grey;
+            
+        }
+        .container {
+            width: 350px;
+            padding: 16px;
+            background-color: purple;
+            color: white;
+            text-align : center;
+            margin: 15%;
+            margin-top: 100px;
+            margin-bottom: 100px;
+            margin-left: 100px;
+            margin-right: 100px;
+            border-radius: 28px;
+        }
+        input[type=text], input[type=password] {
+            width: 100%;
+            background-color: peachpuff;
+            padding: 12px 20px;
+            margin: 8px 0;
+            border: 1px;
+            box-sizing: border-box;
+            border-radius : 9px;
+        }
+        
+        button {
+            background-color: #129116;
+            color: white;
+            border-radius:  20px;
+            padding: 14px 20px;
+            margin: 7px 0 4px 1px;
+            border: none;
+            width: 100%;
+        }
+        button:hover {
+            opacity: 70%;
+        }
+    </style>
+    <div class="container">
+        <input type="text" placeholder="Email">
+        <input type="password" placeholder="Enter Password">
+         <input type="checkbox" checked="checked" name="remember"> Remember me
+        <button type="submit">Login</button>
+        <label>Or Login With</label>
+        <button type = "submit">Google</button>
+        <button type = "submit">Facebook</button>
+    </div>
+
+</body>
+</html>

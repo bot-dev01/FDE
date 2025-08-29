@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <style>
+        body {
+            background-color: aqua;
+            color: rgb(109, 38, 147);
+        }
+    </style>
+
+    <title>Remove Item from Dropdown</title>
+
+</head>
+
+<body>
+
+    <h1>Write a JavaScript program to remove items from a drop-down
+
+        list.</h1>
+
+    <h2>Remove Items from Drop-down List</h2>
+
+    <label for="mySelect">Choose an item:</label>
+
+    <select id="mySelect">
+
+        <option value="apple">Apple</option>
+
+        <option value="banana">Banana</option>
+
+        <option value="orange">Orange</option>
+
+        <option value="grape">Grape</option>
+
+    </select>
+
+    <button onclick="removeSelectedItem()">Remove Selected</button>
+
+    <script>
+
+        function removeSelectedItem() {
+
+            const select = document.getElementById("mySelect");
+
+            const selectedIndex = select.selectedIndex;
+
+            if (selectedIndex !== -1) {
+
+                const removed = select.options[selectedIndex].text;
+
+                select.remove(selectedIndex);
+
+                alert('Removed: ${removed}');
+
+            } else (
+
+                alert("No item selected.")
+            );
+
+        }
+
+
+
+    </script>
+
+</body>
+
+</html>

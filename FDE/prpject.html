@@ -1,0 +1,39 @@
+<!doctype html>
+<head>
+    <style>
+        body{
+            background-color: rgb(0, 0, 0);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+         }
+         
+         
+         .spinner{
+            background-color: rgb(36, 93, 185); 
+            height : 290px;
+            width : 300px;
+            box-sizing: 300px;
+            position: center;
+            top: 50%;
+            border-radius: 50%;
+            border : 5px solid rgb(0, 255, 30);
+            border-top : 25 px solid rgb(17, 1, 1);
+            animation: spin 2.5s linear infinite;
+    
+         }
+         
+           
+          @keyframes spin{
+            to{
+                transform: rotate(12000deg);
+            }
+        }
+        </style>
+        </head>
+    <body>
+        <div class ="spinner"></div>
+        </body>
+
+</html>

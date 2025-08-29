@@ -1,0 +1,174 @@
+body {
+    font-family:Verdana, Tahoma;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+   
+}
+
+.kaido {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+header {
+    background-color: #fafbfb; 
+    padding: 20px 0;
+    border-bottom: 1px solid #f0f3f4;
+}
+
+header .kaido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #0d100ff2; 
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    
+}
+
+nav ul li a:hover {
+    color: #38e415;
+}
+
+.account a {
+    display:contents;
+    
+}
+
+.shiro {
+    background: linear-gradient(135deg, #356066 0%, #80cbc4 100%);
+    color: #fff;
+    padding: 100px 0;
+    text-align: center;
+}
+
+.shiro h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+.shiro p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+.search-bar {
+    display: flex;
+    max-width: 600px;
+    margin: 0 auto;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.search-bar input[type="text"] {
+    flex-grow: 1;
+    padding: 15px;
+    border: none;
+    font-size: 1em;
+}
+
+.search-bar button {
+    background-color: #00897b;
+    color: #fff;
+    border: none;
+    padding: 15px 25px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.search-bar button:hover {
+    background-color: #00695c;
+}
+
+.garp {
+    padding: 60px 0;
+    background: linear-gradient(135deg, #356066 0%, #80cbc4 100%);
+}
+
+.garp .kaido {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.luffy {
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    flex: 1;
+}
+
+.luffy h3 {
+    color: #00897b;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.luffy p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+.zoro {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+
+.learn-more {
+    display: inline-block;
+    background-color: #00897b;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+.learn-more:hover {
+    background-color: #26bf26;
+}
+
+.sanji {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    color: #777;
+    font-size: 0.9em;
+}
+
+.social-icons a {
+    display: inline-block;
+    width: 25px;
+    height: 25px;
+    background-color: #ccc; 
+    border-radius: 50%;
+    
+}
+

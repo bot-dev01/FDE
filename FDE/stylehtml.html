@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Style HTML with JavaScript</title>
+</head>
+<body>
+    <h2 id ="heading"> This is Heading</h2>
+    <p id = "paragraph"> Click this button to change my style</p>
+    <button onclick ="changeStyle()">Change Style</button>
+    <script>
+        function changeStyle(){
+            const heading = document.getElementById("heading");
+            const paragraph = document.getElementById("paragraph");
+            heading.stylecolor="blue";
+            heading.style.fontFanily="verdata,sans-serif";
+            heading.style.textTransform="uppercase";
+
+            paragraph.style.color="purple";
+            paragraph.style.fontFamily="verdata,sans-serif";
+            paragraph.style.fontSize = "30px";
+            paragraph.style.backgroundColor = "green";
+            paragraph.style.border ="2px dotted yellow"
+        }
+    </script>
+</body>
+</html>
